@@ -1,0 +1,18 @@
+{
+  "id": "./?sprava",
+  "name": "L.U.C.I Správa",
+  "short_name": "Správa",
+  "description": "L.U.C.I – správa firmy a appky",
+  "lang": "sk",
+  "start_url": "./?sprava",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e2a3d",
+  "theme_color": "#0e2a3d",
+  "icons": [
+    {"src": "sprava-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "sprava-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "sprava-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
