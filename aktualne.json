@@ -1,8 +1,8 @@
 {
- "verzia": "0.29.9",
- "priecinok": "0299",
+ "verzia": "0.29.10",
+ "priecinok": "0299a",
  "subory": {
-  "index.html": "79113d32c0350cbf30fbe8073e2381db27381b686d063c6a0e02f52a24538c05",
-  "sw.js": "4fc954e944ad2ed1cd7cb212a28e0e4a38d2f612e90d98291653ed5804b1d471"
+  "index.html": "a8dd77304fc739f150ae9bb899009a4f76056cfc479fe7eee26c7ecff9823967",
+  "sw.js": "6d9c21aaef52cf8e93c02bff566cf88945a8f83183ff47c0c46132ff151fc785"
  }
 }
