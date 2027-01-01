@@ -1,8 +1,8 @@
 {
- "verzia": "0.30.25",
- "priecinok": "0325",
+ "verzia": "0.30.27",
+ "priecinok": "0327",
  "subory": {
-  "index.html": "8ba566211e21c20d3f3e4fd81843d4bcd5de20a3dffb92f01a04094d6c6a2e91",
-  "sw.js": "1e74d3f674d52b25eb467f211f7fad4793dcbe552e58206efa11361c2fbb4cdf"
+  "index.html": "ba438ce5204c6539779633aeeb8b859c8398a91e1e46c851516c6addca0b9601",
+  "sw.js": "ef306c3c2ee3aa9c8ec327e1287ede85bf796b5ad75d2fdf54c807e2d8b5161f"
  }
 }
